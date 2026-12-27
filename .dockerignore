@@ -1,0 +1,9 @@
+*
+!package.json
+!package-lock.json
+!slack-host-network.mjs
+!slack-user.mjs
+!slack-session.mjs
+!slack-files.mjs
+!slack-rich-text.mjs
+!slack-reads.json

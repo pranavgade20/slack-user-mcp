@@ -1,0 +1,19 @@
+{
+  "name": "slack-user-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP server for Slack user sessions",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node slack-user.mjs --stdio",
+    "test": "node --test tests/*.test.mjs && node --input-type=module < tests/slack-image.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "zod": "3.25.76"
+  }
+}
